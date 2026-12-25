@@ -1,0 +1,21 @@
+Sumber gambar event (Wikimedia Commons)
+============================================================
+
+konser_rock.jpg
+  Judul   : AlhambraMX.jpg
+  Pembuat : Robinhood92
+  Lisensi : CC BY-SA 3.0
+  Sumber  : https://commons.wikimedia.org/wiki/File:AlhambraMX.jpg
+
+pameran_seni.jpg
+  Judul   : Contemporary art gallery exhibition in Bangkok (184).jpg
+  Pembuat : Gkm563
+  Lisensi : CC0
+  Sumber  : https://commons.wikimedia.org/wiki/File:Contemporary_art_gallery_exhibition_in_Bangkok_(184).jpg
+
+festival_makanan.jpg
+  Judul   : Romaria do Alto de Santo Amaro - Visitors among festival food stalls - Alcantara Lisboa - Jppico IMG7457.jpg
+  Pembuat : Jppico
+  Lisensi : CC BY 4.0
+  Sumber  : https://commons.wikimedia.org/wiki/File:Romaria_do_Alto_de_Santo_Amaro_-_Visitors_among_festival_food_stalls_-_Alcantara_Lisboa_-_Jppico_IMG7457.jpg
+
